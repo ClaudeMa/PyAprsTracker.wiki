@@ -1,6 +1,6 @@
 Create a service file for pyaprstracker using the following command: 
 
-_**sudo nano /etc/systemd/system/pyaprstracker.service**
+_**sudo nano /etc/systemd/system/pyaprstracker.service**_
 
 Paste the following: 
 
@@ -37,16 +37,18 @@ Paste the following:
 ***
 
 
+
 Make sure to replace all instances of “<YOUR_USER>” with your username without the  brackets. 
 
-Save the file, and issue the following commands: 
+Save the file, and issue the following commands:
+ 
 
-_**sudo systemctl --user daemon-reload **_
+_**sudo systemctl --user daemon-reload**_
 
-_**sudo systemctl enable pyaprstracker.service **_
+_**sudo systemctl enable pyaprstracker.service**_
 
 _**sudo systemctl start pyaprstracker.service**_
 
-Now direwolf will be running in a “screen” session under the conext of our user. At any given time  you can attach yourself to the direwolf instance with: screen -r direwolf or to the aprstracker instance using screen -r aprstracker
+Now direwolf will be running in a “screen” session under the conext of our user. At any given time  you can attach yourself to the direwolf instance with: _**screen -r direwolf**_ or to the aprstracker instance with: _**screen -r aprstracker**_
 
-To detach from the instance, press CTRL + A, and then press your “d” key.
+To detach from the instance, press _**CTRL + A**_, and then press your “_**d**_” key.
